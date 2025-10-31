@@ -26,5 +26,10 @@ pipeline {
                 echo 'Job Complete!'
             }
         }
+        stage('Verified') {
+            steps {
+                echo 'Jenikin Verfied!'
+            }
+        }        
     }
 }
